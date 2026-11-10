@@ -701,6 +701,8 @@ SELF_TEST_GRPC_WIRING_BROKEN = [
 def self_test():
     import tempfile
 
+import utils.transport
+import utils.session
     failed = False
     with tempfile.TemporaryDirectory() as d:
         for name, source in list(SELF_TEST_CASES.items()) + [("clean", SELF_TEST_CLEAN)]:
